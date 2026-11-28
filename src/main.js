@@ -48,3 +48,13 @@ runLoader().then(() => {
 });
 
 window.addEventListener("load", () => ScrollTrigger.refresh());
+
+// Lazy images can change the page height late (mostly on phones): re-measure once they land.
+let refreshTimer;
+document.querySelectorAll("img").forEach((img) => {
+  if (img.complete) return;
+  img.addEventListener("load", () => {
+    clearTimeout(refreshTimer);
+    refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 200);
+  }, { once: true });
+});

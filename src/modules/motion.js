@@ -11,7 +11,8 @@ export let lenis = null;
 
 /* Smooth scroll, synced with ScrollTrigger */
 export function initScroll() {
-  if (reduced) return;
+  // Phones and tablets keep their own native momentum scroll; Lenis is only for mouse and trackpad.
+  if (reduced || !finePointer) return;
   lenis = new Lenis({ duration: 1.15, easing: (t) => 1 - Math.pow(1 - t, 4) });
   lenis.on("scroll", ScrollTrigger.update);
   gsap.ticker.add((time) => lenis.raf(time * 1000));
@@ -196,6 +197,24 @@ export function initFeatured() {
         xPercent: 0,
         ease: "none",
         scrollTrigger: { trigger: img.parentElement, containerAnimation: tween, start: "left right", end: "right left", scrub: true },
+      });
+    });
+  });
+
+  // Phones: each photo opens from a clipped frame and settles its zoom as you scroll.
+  mm.add("(max-width: 860px)", () => {
+    if (reduced) return;
+    track.querySelectorAll(".featured__frame").forEach((fig) => {
+      const img = fig.querySelector("img");
+      gsap.fromTo(fig, { clipPath: "inset(12% 8% 12% 8% round 4px)" }, {
+        clipPath: "inset(0% 0% 0% 0% round 4px)",
+        ease: "none",
+        scrollTrigger: { trigger: fig, start: "top 95%", end: "top 45%", scrub: 0.6 },
+      });
+      gsap.fromTo(img, { scale: 1.25 }, {
+        scale: 1,
+        ease: "none",
+        scrollTrigger: { trigger: fig, start: "top bottom", end: "bottom top", scrub: true },
       });
     });
   });

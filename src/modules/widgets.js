@@ -35,7 +35,8 @@ export function initMap() {
       $(".js-hood-name").textContent = a.name;
       $(".js-hood-vibe").textContent = a.vibe;
       $(".js-hood-median").textContent = `$${a.median}M`;
-      $(".js-hood-homes").textContent = `${HOMES.filter((h) => h.area === a.id).length} residence${a.homes === 1 ? "" : "s"}`;
+      const n = HOMES.filter((h) => h.area === a.id).length;
+      $(".js-hood-homes").textContent = `${n} residence${n === 1 ? "" : "s"}`;
       $(".js-hood-commute").textContent = a.commute;
     };
     if (!animate || reduced) return apply();
