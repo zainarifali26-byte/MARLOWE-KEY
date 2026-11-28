@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marlowe &amp; Key | Private Real Estate, Los Angeles</title>
+    <meta name="description" content="A concept website for a private Los Angeles real estate firm: cinematic residences, live search, neighborhood map, mortgage calculator and home valuation." />
+    <meta property="og:title" content="Marlowe & Key | Private Real Estate, Los Angeles" />
+    <meta property="og:description" content="Homes that hold the light. A concept real estate experience by Zain Ali Arif." />
+    <meta property="og:image" content="/img/hero-dusk.webp" />
+    <meta name="theme-color" content="#15140f" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="/img/hero-dusk.webp" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <span class="loader__mark">M&amp;K</span>
+        <span class="loader__count"><span class="js-count">0</span>%</span>
+      </div>
+      <div class="loader__panel loader__panel--a"></div>
+      <div class="loader__panel loader__panel--b"></div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+
+    <header class="nav">
+      <a class="nav__logo" href="#top" aria-label="Marlowe and Key, home">Marlowe <em>&amp;</em> Key</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#residences">Residences</a>
+        <a href="#neighborhoods">Neighborhoods</a>
+        <a href="#calculator">Finance</a>
+        <a href="#sell">Sell</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__saved js-open-saved" type="button" aria-label="Saved homes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" /></svg>
+          <span class="js-saved-count">0</span>
+        </button>
+        <a class="btn btn--dark magnetic nav__cta" href="#contact"><span>Private viewing</span></a>
+        <button class="nav__burger js-burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </header>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#residences">Residences</a>
+      <a href="#neighborhoods">Neighborhoods</a>
+      <a href="#calculator">Finance</a>
+      <a href="#sell">Sell</a>
+      <a href="#journal">Journal</a>
+      <a href="#contact">Private viewing</a>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="top">
+        <div class="hero__media">
+          <img src="/img/hero-dusk.webp" alt="A glass-walled modern house with a lit pool at dusk" fetchpriority="high" />
+          <div class="hero__shade"></div>
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light hero__eyebrow">Private real estate · Los Angeles</p>
+          <h1 class="hero__title js-split">Homes that <em>hold</em> the light.</h1>
+          <p class="hero__sub">Six hand-picked residences from Malibu to Silver Lake, shown by appointment and sold in confidence.</p>
+
+          <form class="search js-hero-search" aria-label="Search residences">
+            <label class="search__field">
+              <span>Where</span>
+              <select name="area"><option value="all">All neighborhoods</option></select>
+            </label>
+            <label class="search__field">
+              <span>Budget up to</span>
+              <select name="max">
+                <option value="20000000">Any price</option>
+                <option value="5000000">$5M</option>
+                <option value="10000000">$10M</option>
+                <option value="15000000">$15M</option>
+              </select>
+            </label>
+            <label class="search__field">
+              <span>Bedrooms</span>
+              <select name="beds">
+                <option value="0">Any</option>
+                <option value="4">4+</option>
+                <option value="5">5+</option>
+                <option value="6">6+</option>
+              </select>
+            </label>
+            <button class="btn btn--light magnetic" type="submit"><span>Search homes</span></button>
+          </form>
+        </div>
+        <div class="hero__meta">
+          <span>Los Angeles <b class="js-clock">--:--</b></span>
+          <span class="hero__scroll">Scroll<i></i></span>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Bel Air</span><i>✦</i><span>Malibu</span><i>✦</i><span>Hollywood Hills</span><i>✦</i><span>Beverly Crest</span><i>✦</i><span>Silver Lake</span><i>✦</i><span>Calabasas</span><i>✦</i>
+          <span>Bel Air</span><i>✦</i><span>Malibu</span><i>✦</i><span>Hollywood Hills</span><i>✦</i><span>Beverly Crest</span><i>✦</i><span>Silver Lake</span><i>✦</i><span>Calabasas</span><i>✦</i>
+        </div>
+      </div>
+
+      <section class="manifesto section">
+        <p class="eyebrow">01 · Our approach</p>
+        <p class="manifesto__text js-words">We represent a small number of homes at a time, so every one is photographed, priced and shown like the rare thing it is. No open houses, no crowds. Just the right buyer, in the right light.</p>
+        <div class="manifesto__images">
+          <figure class="reveal-img" data-speed="-0.12"><img src="/img/staircase.webp" alt="A sculptural oak staircase in a bright entry hall" loading="lazy" /></figure>
+          <figure class="reveal-img" data-speed="0.1"><img src="/img/pool-loungers.webp" alt="Loungers and umbrellas beside a garden pool" loading="lazy" /></figure>
+        </div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-title">
+        <div class="featured__track js-featured-track">
+          <div class="featured__intro">
+            <p class="eyebrow eyebrow--light">02 · Featured residence</p>
+            <h2 id="featured-title" class="featured__title">The Glass <em>Pavilion</em></h2>
+            <p class="featured__lead">Stone Canyon, Bel Air. A single-level house of glass and travertine around a 75-foot pool.</p>
+            <dl class="featured__specs">
+              <div><dt>Bedrooms</dt><dd><span class="js-num" data-to="6">6</span></dd></div>
+              <div><dt>Baths</dt><dd><span class="js-num" data-to="8">8</span></dd></div>
+              <div><dt>Sq ft</dt><dd><span class="js-num" data-to="9400" data-comma>9,400</span></dd></div>
+              <div><dt>Asking</dt><dd>$18.95M</dd></div>
+            </dl>
+            <button class="btn btn--light magnetic js-open-home" data-id="glass-pavilion" type="button"><span>Explore the residence</span></button>
+          </div>
+          <figure class="featured__frame featured__frame--tall"><img src="/img/living-fire.webp" alt="Living room with a fireplace and low sofa" loading="lazy" /><figcaption>Living room · 28 ft ceilings</figcaption></figure>
+          <figure class="featured__frame"><img src="/img/kitchen.webp" alt="Bright kitchen with a stone island and pendant lights" loading="lazy" /><figcaption>Chef's kitchen</figcaption></figure>
+          <figure class="featured__frame featured__frame--tall"><img src="/img/bedroom.webp" alt="Primary bedroom with an upholstered bed and chandelier" loading="lazy" /><figcaption>Primary suite</figcaption></figure>
+          <figure class="featured__frame featured__frame--wide"><img src="/img/pool-loungers.webp" alt="Pool terrace with loungers" loading="lazy" /><figcaption>Pool terrace at golden hour</figcaption></figure>
+          <div class="featured__end">
+            <p>Shown by appointment only.</p>
+            <a class="link-arrow link-arrow--light" href="#contact">Request a private viewing <span>→</span></a>
+          </div>
+        </div>
+        <div class="featured__progress"><i class="js-featured-progress"></i></div>
+      </section>
+
+      <section class="residences section" id="residences" aria-labelledby="res-title">
+        <div class="section__head">
+          <p class="eyebrow">03 · Residences</p>
+          <h2 id="res-title" class="h2 js-split">Six homes. <em>No noise.</em></h2>
+        </div>
+
+        <div class="filters" role="search" aria-label="Filter residences">
+          <div class="chips js-area-chips" role="group" aria-label="Neighborhood"></div>
+          <div class="filters__row">
+            <label class="range">
+              <span>Max price <b class="js-price-label">$20M</b></span>
+              <input class="js-price" type="range" min="4000000" max="20000000" step="250000" value="20000000" />
+            </label>
+            <div class="seg js-beds" role="group" aria-label="Minimum bedrooms">
+              <button type="button" class="is-on" data-beds="0">Any</button>
+              <button type="button" data-beds="4">4+</button>
+              <button type="button" data-beds="5">5+</button>
+              <button type="button" data-beds="6">6+</button>
+            </div>
+            <label class="select">
+              <span class="sr-only">Sort</span>
+              <select class="js-sort">
+                <option value="featured">Featured</option>
+                <option value="price-desc">Price, high to low</option>
+                <option value="price-asc">Price, low to high</option>
+                <option value="size">Largest first</option>
+              </select>
+            </label>
+          </div>
+          <p class="filters__status" role="status"><span class="js-result-count">6</span> residences</p>
+        </div>
+
+        <div class="grid js-grid"></div>
+        <p class="empty js-empty" hidden>No residences match. Try a wider budget or another neighborhood.</p>
+      </section>
+
+      <div class="compare-tray js-compare-tray" hidden>
+        <p><b class="js-compare-count">0</b> of 3 selected to compare</p>
+        <button class="btn btn--light js-open-compare" type="button"><span>Compare</span></button>
+        <button class="compare-tray__clear js-clear-compare" type="button">Clear</button>
+      </div>
+
+      <section class="hoods section section--dark" id="neighborhoods" aria-labelledby="hoods-title">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--light">04 · Neighborhoods</p>
+          <h2 id="hoods-title" class="h2 js-split">Know the <em>street</em> before the house.</h2>
+        </div>
+        <div class="hoods__wrap">
+          <div class="map">
+            <svg class="map__svg" viewBox="0 0 100 70" aria-hidden="true">
+              <path class="map__coast" d="M0 58 C 10 54, 18 60, 28 58 S 40 66, 52 64 S 70 70, 100 68 L100 70 L0 70 Z" />
+              <path class="map__hills" d="M4 30 C 18 14, 30 20, 40 18 S 62 10, 78 20 S 94 26, 100 22" />
+              <path class="map__road" d="M2 44 C 20 40, 34 46, 50 42 S 76 40, 98 46" />
+              <path class="map__road map__road--thin" d="M30 60 C 34 50, 40 46, 46 40 S 58 28, 64 22" />
+              <text x="76" y="65" class="map__label">Pacific Ocean</text>
+            </svg>
+            <div class="map__pins js-pins"></div>
+          </div>
+          <article class="hood-card js-hood-card" aria-live="polite">
+            <figure><img class="js-hood-img" src="/img/hero-dusk-sm.webp" alt="" /></figure>
+            <div class="hood-card__body">
+              <h3 class="js-hood-name">Bel Air</h3>
+              <p class="js-hood-vibe"></p>
+              <dl>
+                <div><dt>Median home*</dt><dd class="js-hood-median"></dd></div>
+                <div><dt>Our listings</dt><dd class="js-hood-homes"></dd></div>
+                <div><dt>Commute</dt><dd class="js-hood-commute"></dd></div>
+              </dl>
+              <button class="link-arrow link-arrow--light js-hood-view" type="button">See homes here <span>→</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="footnote footnote--light">*Illustrative figures for this concept, not market data.</p>
+      </section>
+
+      <section class="process section" aria-labelledby="process-title">
+        <div class="section__head">
+          <p class="eyebrow">05 · How it works</p>
+          <h2 id="process-title" class="h2 js-split">From first call to <em>keys</em>.</h2>
+        </div>
+        <div class="process__wrap">
+          <svg class="process__line" viewBox="0 0 4 400" preserveAspectRatio="none" aria-hidden="true"><line class="js-process-line" x1="2" y1="0" x2="2" y2="400" /></svg>
+          <ol class="process__steps">
+            <li><span>01</span><div><h3>A private brief</h3><p>One conversation about how you live, what you love and what you will not compromise on.</p></div></li>
+            <li><span>02</span><div><h3>A short list</h3><p>Three to five homes, including quiet listings that never reach the open market.</p></div></li>
+            <li><span>03</span><div><h3>Viewings, your way</h3><p>Early mornings, golden hour or a video walkthrough from anywhere in the world.</p></div></li>
+            <li><span>04</span><div><h3>Offer to keys</h3><p>We negotiate, coordinate inspections and escrow, and hand you the keys.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="calc section section--paper" id="calculator" aria-labelledby="calc-title">
+        <div class="calc__intro">
+          <p class="eyebrow">06 · Finance</p>
+          <h2 id="calc-title" class="h2 js-split">What it costs, <em>month to month</em>.</h2>
+          <p class="calc__lead">Move the sliders to see an estimated monthly payment, including property tax and insurance.</p>
+        </div>
+        <div class="calc__body">
+          <div class="calc__controls">
+            <label class="range range--big"><span>Home price <b class="js-c-price-l"></b></span><input class="js-c-price" type="range" min="1000000" max="20000000" step="50000" value="9850000" /></label>
+            <label class="range range--big"><span>Down payment <b class="js-c-down-l"></b></span><input class="js-c-down" type="range" min="10" max="60" step="1" value="25" /></label>
+            <label class="range range--big"><span>Interest rate <b class="js-c-rate-l"></b></span><input class="js-c-rate" type="range" min="3" max="9" step="0.05" value="6.25" /></label>
+            <div class="seg seg--big js-c-term" role="group" aria-label="Loan term">
+              <button type="button" data-term="15">15 years</button>
+              <button type="button" class="is-on" data-term="30">30 years</button>
+            </div>
+          </div>
+          <div class="calc__result">
+            <div class="donut-wrap">
+              <svg class="donut" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="donut__bg" cx="60" cy="60" r="48" />
+                <circle class="donut__seg donut__seg--a js-d-a" cx="60" cy="60" r="48" />
+                <circle class="donut__seg donut__seg--b js-d-b" cx="60" cy="60" r="48" />
+                <circle class="donut__seg donut__seg--c js-d-c" cx="60" cy="60" r="48" />
+              </svg>
+              <div class="calc__total">
+                <span>Estimated monthly</span>
+                <strong class="js-c-total">$0</strong>
+              </div>
+            </div>
+            <ul class="calc__legend">
+              <li><i class="k-a"></i>Principal and interest <b class="js-c-pi"></b></li>
+              <li><i class="k-b"></i>Property tax <b class="js-c-tax"></b></li>
+              <li><i class="k-c"></i>Insurance <b class="js-c-ins"></b></li>
+              <li class="calc__loan">Loan amount <b class="js-c-loan"></b></li>
+            </ul>
+            <p class="footnote">Estimate only. Tax at 1.2% and insurance at 0.35% of the price per year.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sell section section--dark" id="sell" aria-labelledby="sell-title">
+        <div class="sell__media" aria-hidden="true"><img src="/img/white-pool.webp" alt="" loading="lazy" /></div>
+        <div class="sell__inner">
+          <p class="eyebrow eyebrow--light">07 · Sell with us</p>
+          <h2 id="sell-title" class="h2 js-split">What is your home <em>worth</em>?</h2>
+          <form class="valuation js-valuation" novalidate>
+            <div class="valuation__progress"><i class="js-v-bar"></i></div>
+            <p class="valuation__step-label"><span class="js-v-step">1</span> / 3</p>
+            <fieldset class="v-step is-active" data-step="1">
+              <legend>Where is it?</legend>
+              <label class="field field--light"><span>Neighborhood</span><select name="area" class="js-v-area"></select></label>
+              <label class="field field--light"><span>Street (optional)</span><input name="street" type="text" autocomplete="off" placeholder="e.g. Stone Canyon Road" /></label>
+            </fieldset>
+            <fieldset class="v-step" data-step="2">
+              <legend>Tell us about it</legend>
+              <label class="field field--light"><span>Interior size (sq ft)</span><input class="js-v-sqft" name="sqft" type="number" min="800" max="30000" step="100" value="4500" /></label>
+              <div class="field field--light"><span>Condition</span>
+                <div class="seg seg--light js-v-cond" role="group" aria-label="Condition">
+                  <button type="button" data-v="0.9">Needs work</button>
+                  <button type="button" class="is-on" data-v="1">Good</button>
+                  <button type="button" data-v="1.12">Renovated</button>
+                </div>
+              </div>
+              <p class="field-error js-v-error" role="alert"></p>
+            </fieldset>
+            <fieldset class="v-step" data-step="3">
+              <legend>Your estimate</legend>
+              <p class="v-result"><span class="js-v-low">$0</span> to <span class="js-v-high">$0</span></p>
+              <p class="v-note">An illustrative range for this concept, not an appraisal. A specialist would visit before giving a real number.</p>
+            </fieldset>
+            <div class="valuation__nav">
+              <button type="button" class="btn btn--ghost-light js-v-back" disabled><span>Back</span></button>
+              <button type="button" class="btn btn--light magnetic js-v-next"><span>Continue</span></button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="team section" aria-labelledby="team-title">
+        <div class="section__head">
+          <p class="eyebrow">08 · The partners</p>
+          <h2 id="team-title" class="h2 js-split">Two people. <em>One phone number.</em></h2>
+        </div>
+        <div class="team__grid">
+          <article class="person">
+            <figure class="reveal-img"><img src="/img/agent-woman.webp" alt="Portrait of Claire Marlowe in a light grey suit" loading="lazy" /></figure>
+            <h3>Claire Marlowe</h3>
+            <p class="person__role">Founding partner · Westside and Malibu</p>
+            <p>Grew up in Pacific Palisades and has walked most of the coast road on foot. Handles every Malibu viewing herself.</p>
+          </article>
+          <article class="person person--offset">
+            <figure class="reveal-img"><img src="/img/agent-man.webp" alt="Portrait of Daniel Key in a bright living room" loading="lazy" /></figure>
+            <h3>Daniel Key</h3>
+            <p class="person__role">Founding partner · Hills and Eastside</p>
+            <p>A former architect who still reads floor plans before listings. Leads every hillside and design-led home.</p>
+          </article>
+        </div>
+        <p class="footnote">Fictional people for a design concept.</p>
+      </section>
+
+      <section class="journal section section--paper" id="journal" aria-labelledby="journal-title">
+        <div class="section__head">
+          <p class="eyebrow">09 · Journal</p>
+          <h2 id="journal-title" class="h2 js-split">Notes from <em>the canyon</em>.</h2>
+        </div>
+        <div class="journal__grid js-journal"></div>
+      </section>
+
+      <section class="cta" id="contact" aria-labelledby="cta-title">
+        <div class="cta__media" aria-hidden="true"><img src="/img/la-palms.webp" alt="" loading="lazy" /></div>
+        <div class="cta__inner">
+          <h2 id="cta-title" class="cta__title js-split">Find your place <em>in the light.</em></h2>
+          <form class="contact js-contact" novalidate>
+            <label class="field field--light"><span>Name</span><input name="name" type="text" autocomplete="name" /></label>
+            <label class="field field--light"><span>Email</span><input name="email" type="email" autocomplete="email" /></label>
+            <label class="field field--light"><span>Interested in</span>
+              <select name="home" class="js-contact-home"><option value="">Any residence</option></select>
+            </label>
+            <button class="btn btn--light magnetic" type="submit"><span>Request a private viewing</span></button>
+            <p class="contact__status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <a class="nav__logo nav__logo--big" href="#top">Marlowe <em>&amp;</em> Key</a>
+        <p>Private real estate · Los Angeles</p>
+      </div>
+      <div class="footer__bottom">
+        <p>A concept website. Homes, people and figures are fictional. Photography from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+        <p>Designed and built by <a href="https://zainaliarif.com" target="_blank" rel="noopener noreferrer">Zain Ali Arif</a></p>
+      </div>
+    </footer>
+
+    <dialog class="home-modal js-home-modal" aria-labelledby="hm-title">
+      <button class="modal-close js-close-home" type="button" aria-label="Close">×</button>
+      <div class="home-modal__gallery">
+        <div class="hm-stage js-hm-stage"></div>
+        <button class="hm-arrow hm-arrow--prev js-hm-prev" type="button" aria-label="Previous photo">←</button>
+        <button class="hm-arrow hm-arrow--next js-hm-next" type="button" aria-label="Next photo">→</button>
+        <div class="hm-thumbs js-hm-thumbs"></div>
+      </div>
+      <div class="home-modal__body">
+        <p class="eyebrow js-hm-area"></p>
+        <h2 id="hm-title" class="js-hm-title"></h2>
+        <p class="hm-address js-hm-address"></p>
+        <p class="hm-price js-hm-price"></p>
+        <dl class="hm-specs js-hm-specs"></dl>
+        <p class="hm-blurb js-hm-blurb"></p>
+        <ul class="hm-features js-hm-features"></ul>
+        <div class="hm-tour">
+          <h3>Schedule a private tour</h3>
+          <div class="hm-days js-hm-days" role="group" aria-label="Choose a day"></div>
+          <div class="seg js-hm-times" role="group" aria-label="Choose a time">
+            <button type="button" class="is-on">10:00</button><button type="button">13:00</button><button type="button">17:30</button>
+          </div>
+          <button class="btn btn--dark js-hm-book" type="button"><span>Request this tour</span></button>
+          <p class="hm-tour__status js-hm-status" role="status"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="side-panel js-panel" aria-labelledby="panel-title">
+      <button class="modal-close js-close-panel" type="button" aria-label="Close">×</button>
+      <h2 id="panel-title" class="js-panel-title">Saved homes</h2>
+      <div class="side-panel__body js-panel-body"></div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
